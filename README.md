@@ -45,3 +45,12 @@ The five GPAs sum to 17.45, so the average is 17.45 ÷ 5 = 3.49. The course has 
 This project helped me see how classes give each part of a program a clear responsibility. A `Student` validates its own data, while a `Course` works with the roster. Encapsulation keeps the fields private and gives the rest of the program a clear way to read or change them. For example, both `setGpa` and `updateGPA` use the same GPA validation.
 
 The trickiest part was calculating the average with a partially filled array. I counted the occupied slots as I added up their GPAs, so the extra slot did not affect the result. Including a student with a GPA of exactly 3.50 also made it easy to see that the honors check included the boundary value.
+
+
+## F. Open and run in IntelliJ IDEA
+
+1. On the IntelliJ IDEA welcome screen, select **Get from VCS** and clone `https://github.com/kubasovakristina2008-beep/Assignment1.git`. The clone sets up `origin` automatically.
+2. In **File → Project Structure**, select a JDK. If `src` is not already a source root, right-click it and choose **Mark Directory as → Sources Root**.
+3. Open `src/Main.java` and click the green Run icon next to `main`. Compare the Run window output with the results in section D.
+
+For later changes, pull `main`, create a branch, commit the changes, and use **Git → Push** to send the branch to `origin`. Open a pull request into `main` on GitHub.
